@@ -5,6 +5,7 @@ Personal store for links, custom skills, agents, and a catalog of upstream agent
 ## Contents
 
 - [links/ui.md](links/ui.md) — UI libraries, GitHub repos, and design references
+- [links/agents.md](links/agents.md) — agent skills, agents, plugins, and MCP servers
 - [skills/](skills/) — custom skills
 - [agents/](agents/) — custom agents
 - [catalog/README.md](catalog/README.md) — curated upstream agent skills
