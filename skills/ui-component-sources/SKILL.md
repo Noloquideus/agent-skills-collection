@@ -1,0 +1,148 @@
+---
+name: ui-component-sources
+description: Curated list of ready-made UI component libraries, copy-paste catalogs, page blocks, framework kits, design reference sites, and GitHub UI repositories. Use when building or redesigning web UI, choosing a component library, looking for dashboards, landing pages, Tailwind/React/Vue/Angular kits, GitHub UI repos, or when the user asks for UI sources, UI libraries, or design references.
+---
+
+# UI component sources
+
+When the task needs ready-made UI components, page blocks, GitHub UI repos, or visual references, use this list first. Prefer the recommended stack unless the project already has a design system.
+
+Recommended stack for AI-assisted UI: shadcn/ui + 21st.dev + Magic UI + React Bits.
+
+Top picks: 21st.dev, shadcn/ui, Aceternity UI, React Bits, Uiverse.
+
+coss/ui analogs: Origin UI, Untitled UI, Dice UI, Cult UI, shadcn/ui.
+
+Source dialogues:
+- https://chatgpt.com/share/6b3315b8-b2b4-83ed-81bc-02c19bc60284
+- https://chatgpt.com/share/6b33171b-019c-83ed-8655-115587db4eea
+
+## 1. Ready component libraries
+
+| Name | URL | Use for |
+|---|---|---|
+| shadcn/ui | https://ui.shadcn.com | React + Tailwind, copy-and-own source |
+| Material UI | https://mui.com | React, Material Design |
+| Ant Design | https://ant.design | Admin, CRM, enterprise apps |
+| Mantine | https://mantine.dev | React components, hooks, forms, tables |
+| daisyUI | https://daisyui.com | Tailwind components and themes |
+| Flowbite | https://flowbite.com | Tailwind forms, tables, menus, cards |
+
+## 2. Copy-paste components with source
+
+| Name | URL | Use for |
+|---|---|---|
+| 21st.dev | https://21st.dev | Community catalog of modern components |
+| Aceternity UI | https://ui.aceternity.com | Animation, gradients, landing blocks |
+| Magic UI | https://magicui.design | Animated React components |
+| Uiverse | https://uiverse.io | Buttons, toggles, loaders, cards |
+| React Bits | https://reactbits.dev | Interactive components, text animation, backgrounds |
+| Animate UI | https://animate-ui.com | Animated interface elements |
+
+## 3. Blocks and page templates
+
+| Name | URL | Use for |
+|---|---|---|
+| Tailwind Plus | https://tailwindcss.com/plus | Professional UI components and templates |
+| Preline UI | https://preline.co | Dashboards, forms, menus, tables |
+| HyperUI | https://www.hyperui.dev | Free Tailwind components |
+| Float UI | https://floatui.com | Responsive blocks and templates |
+| TailGrids | https://tailgrids.com | Site and app components |
+| Origin UI | https://originui.com | Minimal modern components |
+| Tremor | https://www.tremor.so | Charts, analytics, dashboards |
+| Tabler | https://tabler.io | Admin panels |
+
+## 4. Framework libraries
+
+| Name | URL | Stack |
+|---|---|---|
+| Radix UI | https://www.radix-ui.com | React headless |
+| Headless UI | https://headlessui.com | React / Vue |
+| Chakra UI | https://chakra-ui.com | React |
+| PrimeReact | https://primereact.org | React |
+| PrimeVue | https://primevue.org | Vue |
+| Vuetify | https://vuetifyjs.com | Vue |
+| Nuxt UI | https://ui.nuxt.com | Vue / Nuxt |
+| NG-ZORRO | https://ng.ant.design | Angular |
+| Bootstrap | https://getbootstrap.com | HTML / CSS / JS |
+
+## 5. UI kits and design references
+
+| Name | URL | Use for |
+|---|---|---|
+| Figma Community | https://www.figma.com/community | Design systems and UI kits |
+| Untitled UI | https://www.untitledui.com | Professional design system |
+| Mobbin | https://mobbin.com | Real product interfaces |
+| Dribbble | https://dribbble.com | Design concepts |
+| Page Flows | https://pageflows.com | User flows and screens |
+| Refero | https://refero.design | Web interface examples |
+| Awwwards | https://www.awwwards.com | Creative websites |
+
+## 6. Extra catalogs
+
+| Name | URL |
+|---|---|
+| shadcn/ui blocks | https://v3.shadcn.com/blocks |
+| Aceternity bento grid | https://ui.aceternity.com/categories/bento-grid |
+| Preline blocks | https://preline.co/blocks |
+| Preline Figma | https://preline.co/figma |
+| Preline UI Figma on Gumroad | https://htmlstream.gumroad.com/l/Figma |
+| Windy Toolbox kits | https://windytoolbox.com/kits |
+| MUI free React dashboards | https://mui.com/store/collections/free-react-dashboard |
+| FinalUI coded components | https://finalui.com/coded-ui-components |
+
+## 7. GitHub repositories
+
+| Repo | URL | Use for |
+|---|---|---|
+| cosscom/ui | https://github.com/cosscom/ui | Starting repo from the dialogue |
+| shadcn-ui/ui | https://github.com/shadcn-ui/ui | Universal component set |
+| shadcn/originui | https://github.com/shadcn/originui | Minimal forms and UI elements |
+| untitleduico/react | https://github.com/untitleduico/react | Modern React design system |
+| sadmann7/diceui | https://github.com/sadmann7/diceui | Advanced interactive components |
+| nolly-studio/cult-ui | https://github.com/nolly-studio/cult-ui | Unusual React components |
+| brijr/components | https://github.com/brijr/components | UI components and blocks |
+| hsuanyi-chou/shadcn-ui-expansions | https://github.com/hsuanyi-chou/shadcn-ui-expansions | shadcn/ui extensions |
+| bundui/components | https://github.com/bundui/components | Components for modern apps |
+| shadcnspace/shadcnspace | https://github.com/shadcnspace/shadcnspace | Components, blocks, templates |
+| magicuidesign/magicui | https://github.com/magicuidesign/magicui | Animated cards, gradients, backgrounds |
+| DavidHDev/react-bits | https://github.com/DavidHDev/react-bits | Interactive elements and text animation |
+| ibelick/motion-primitives | https://github.com/ibelick/motion-primitives | Smooth animations for minimal UI |
+| imskyleen/animate-ui | https://github.com/imskyleen/animate-ui | Animated shadcn-based elements |
+| educlopez/smoothui | https://github.com/educlopez/smoothui | Micro-animations and interactive components |
+| tremorlabs/tremor | https://github.com/tremorlabs/tremor | Charts and analytics components |
+| tremorlabs/tremor-blocks | https://github.com/tremorlabs/tremor-blocks | Ready dashboard blocks |
+| sadmann7/tablecn | https://github.com/sadmann7/tablecn | Advanced data tables |
+| marmelab/shadcn-admin-kit | https://github.com/marmelab/shadcn-admin-kit | Admin interfaces |
+| shadcnblocks/shadcn-ui-blocks | https://github.com/shadcnblocks/shadcn-ui-blocks | Ready interface sections |
+| assistant-ui/assistant-ui | https://github.com/assistant-ui/assistant-ui | AI chat components |
+| Blazity/shadcn-chatbot-kit | https://github.com/Blazity/shadcn-chatbot-kit | Chatbot UI |
+| elevenlabs/ui | https://github.com/elevenlabs/ui | Voice interface components |
+| birobirobiro/awesome-shadcn-ui | https://github.com/birobirobiro/awesome-shadcn-ui | Large shadcn ecosystem catalog |
+
+## 8. GitHub topics
+
+| Topic | URL |
+|---|---|
+| shadcn-ui | https://github.com/topics/shadcn-ui |
+| ui-components | https://github.com/topics/ui-components |
+| component-library | https://github.com/topics/component-library |
+
+## 9. Research pages
+
+| URL |
+|---|
+| https://preline.co/docs/about.html |
+| https://www.ftium4.com/ux-weekly-269.html |
+| https://toolfolio.io/blog/discover-share-and-craft-ui-components-with-top-design-engineers-efficiently |
+| https://www.tailawesome.com/resources/flowbite-admin-dashboard |
+| https://pmbanugo.me/blog/top-x-react-ui-library |
+| https://www.kindacode.com/article/best-open-source-admin-dashboard-libraries-for-react |
+| https://codinggun.com/css/tailwind-components |
+| https://vercel.com/blog/category/community |
+| https://www.komarov.design/uiverse-500-biezkoshtovnikh-ieliemientiv-intierfieisu-z-vidkritim-kodom |
+| https://allutilitycss.com/tools/motion-primitives |
+| https://dev.to/hadil/the-ultimate-list-of-27-frontend-libraries-for-creative-developers-15go |
+| https://uxresources.info/code.php |
+| https://windybase.com/items/smoothui |
+| https://www.frontoverflow.com/magazine/32 |
