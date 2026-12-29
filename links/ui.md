@@ -217,3 +217,99 @@ coss/ui analogs: Origin UI, Untitled UI, Dice UI, Cult UI, shadcn/ui
 | Component Gallery | https://component.gallery | Components from various design systems |
 | UI Skills | https://uiskills.design | Interface design resources |
 | shadcn Registry Directory | https://ui.shadcn.com/docs/registry/directory | Third-party shadcn libraries |
+
+## Telegram: design and UI/UX
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| UI_UX Inspiration | https://t.me/uiux_design | Design and visual references |
+| UI/UX Designer | https://t.me/uxidesign | Design tools and trends |
+| UX/UI by Uprock | https://t.me/uprockpro | Resource roundups and design reviews |
+| 4Design | https://t.me/fourdesign | Templates, icons, fonts, and tools |
+| Best UI/UX Ideas | https://t.me/best_ui_ux_designs | Interface ideas and free materials |
+| Interfacely | https://t.me/interfacely | Web design examples |
+| Telegram Designers | https://t.me/designers | Telegram interface concepts |
+| Figma mockups | https://t.me/figma_maketss | Figma mockups and resources |
+
+## Telegram: frontend and components
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| Frontend_ru | https://t.me/frontend_ru | Frontend developer community |
+| Frontend Notes | https://t.me/frontendnoteschannel | Frontend materials |
+| FrontEnd Development | https://t.me/fedevelopment | Libraries, tools, and articles |
+| FrontEndDev | https://t.me/front_end_dev | News and tutorials |
+| CSS RU | https://t.me/css_ru | CSS and layout discussion |
+| Web Skills | https://t.me/web_skills | Modern website development |
+
+## Reddit communities
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| r/UI_Design | https://www.reddit.com/r/UI_Design | UI concepts and discussion |
+| r/web_design | https://www.reddit.com/r/web_design | Web design and tools |
+| r/UXDesign | https://www.reddit.com/r/UXDesign | User experience |
+| r/shadcn | https://www.reddit.com/r/shadcn | shadcn ecosystem components |
+| r/reactjs | https://www.reddit.com/r/reactjs | New React libraries |
+| r/tailwindcss | https://www.reddit.com/r/tailwindcss | Components and templates |
+| r/css | https://www.reddit.com/r/css | CSS effects and solutions |
+| r/FigmaDesign | https://www.reddit.com/r/FigmaDesign | Mockups and plugins |
+| r/design_critiques | https://www.reddit.com/r/design_critiques | Design discussion and critique |
+| r/SideProject | https://www.reddit.com/r/SideProject | New projects and their interfaces |
+| r/SaaS | https://www.reddit.com/r/SaaS | SaaS products and business interfaces |
+
+## Forums and developer communities
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| shadcn Discussions | https://github.com/shadcn-ui/ui/discussions | UI component discussion |
+| Figma Forum | https://forum.figma.com | Designer forum |
+| Frontend Mentor | https://www.frontendmentor.io | Design challenges with code |
+| DEV Community | https://dev.to/t/frontend | Articles and new libraries |
+| StackBlitz | https://stackblitz.com | Interactive code examples |
+| CodeSandbox | https://codesandbox.io | Projects and component implementations |
+| JSFiddle | https://jsfiddle.net | HTML, CSS, and JS experiments |
+| Hacker News | https://news.ycombinator.com | New projects and tools |
+| Indie Hackers | https://www.indiehackers.com | Independent developer projects |
+| Product Hunt | https://www.producthunt.com | New products and UI libraries |
+| Peerlist | https://peerlist.io | Designer and developer projects |
+| Layers | https://layers.to | Design community |
+
+## Discord
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| Reactiflux | https://www.reactiflux.com | React developers |
+| Frontend Mentor Discord | https://www.frontendmentor.io/community | Design and frontend |
+| Next.js Discord | https://nextjs.org/discord | Next.js application development |
+| Tailwind CSS Discord | https://discord.gg/tailwindcss | Tailwind community |
+| Disboard | https://disboard.org | Search for topical Discord servers |
+
+## Blogs, newsletters, and aggregators
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| Codrops | https://tympanus.net/codrops | Creative frontend with source code |
+| Codrops Component Libraries | https://tympanus.net/codrops/discover/topic/component-libraries | New component libraries |
+| Codrops Collective | https://collective.beehiiv.com | Regular frontend resource roundups |
+| Sidebar | https://sidebar.io | Design resources |
+| HeyDesigner | https://heydesigner.com | Design, tools, and development |
+| CSS-Tricks | https://css-tricks.com | CSS techniques and components |
+| Smashing Magazine | https://www.smashingmagazine.com | UX/UI and frontend |
+| UX Collective | https://uxdesign.cc | Product design |
+| Refactoring UI | https://www.refactoringui.com | Design for programmers |
+| Frontend Focus | https://frontendfoc.us | Frontend material roundups |
+| FreeFrontend | https://freefrontend.com | Ready components with code |
+| CSS Script | https://www.cssscript.com | Ready CSS and JavaScript components |
+
+## Social networks
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| X — #shadcn | https://x.com/hashtag/shadcn | New shadcn components |
+| X — #uidesign | https://x.com/hashtag/uidesign | UI concepts |
+| X — #designtwitter | https://x.com/hashtag/designtwitter | Design community |
+| X — @shadcn | https://x.com/shadcn | Author of shadcn/ui |
+| X — @ibelick | https://x.com/ibelick | Design and animated components |
+| Pinterest | https://www.pinterest.com | Visual references |
+| Are.na | https://www.are.na | Creative collections and concepts |
