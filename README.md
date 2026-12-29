@@ -8,6 +8,7 @@ Personal store for links, custom skills, agents, and a catalog of upstream agent
 - [links/agents.md](links/agents.md) — agent skills, agents, plugins, and MCP servers
 - [links/databases.md](links/databases.md) — databases, storage engines, and comparison catalogs
 - [links/messaging.md](links/messaging.md) — message brokers and event streaming platforms
+- [links/llm.md](links/llm.md) — LLM models, API providers, serving, and evaluation tools
 - [skills/](skills/) — custom skills
 - [agents/](agents/) — custom agents
 - [catalog/README.md](catalog/README.md) — curated upstream agent skills
