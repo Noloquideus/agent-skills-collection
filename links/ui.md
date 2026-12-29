@@ -137,3 +137,83 @@ coss/ui analogs: Origin UI, Untitled UI, Dice UI, Cult UI, shadcn/ui
 - https://uxresources.info/code.php
 - https://windybase.com/items/smoothui
 - https://www.frontoverflow.com/magazine/32
+
+## More ready UI components
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| Kibo UI | https://www.kibo-ui.com | Extended shadcn components |
+| Intent UI | https://intentui.com | Modern component library |
+| Kokonut UI | https://kokonutui.com | Interactive components and animation |
+| ReUI | https://reui.io | React application components |
+| MVPBlocks | https://blocks.mvp-subha.me | SaaS and MVP components |
+| Launch UI | https://www.launchuicomponents.com | Landing page components |
+| Eldora UI | https://www.eldoraui.site | Animated components |
+| Syntax UI | https://syntaxui.com | Components, effects, and animation |
+| Fancy Components | https://www.fancycomponents.dev | Unusual interactive elements |
+| UI Layouts | https://www.ui-layouts.com | Components and animation |
+| Hover.dev | https://www.hover.dev | Interactive React components |
+| Park UI | https://park-ui.com | Configurable design system |
+| Ark UI | https://ark-ui.com | Headless components |
+| Base UI | https://base-ui.com | Accessible React components |
+| React Aria | https://react-spectrum.adobe.com/react-aria | Accessible UI components |
+| HeroUI | https://www.heroui.com | Modern React library |
+| NextUI Pro | https://heroui.pro | Premium ready blocks |
+| Mamba UI | https://mambaui.com | Tailwind components |
+| Meraki UI | https://merakiui.com | Responsive Tailwind components |
+| TW Elements | https://tw-elements.com | Tailwind CSS components |
+| Kutty | https://kutty.netlify.app | Web application components |
+| HTMLrev | https://htmlrev.com | Free HTML templates |
+| Cruip | https://cruip.com | Modern website templates |
+| CodePen | https://codepen.io | Ready elements and CSS/JS experiments |
+
+## Web design inspiration
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| Godly | https://godly.website | Modern creative websites |
+| Land-book | https://land-book.com | Beautiful website collection |
+| Lapa Ninja | https://www.lapa.ninja | Landing page designs |
+| Landingfolio | https://www.landingfolio.com | Landings and individual sections |
+| SiteInspire | https://www.siteinspire.com | Web design collection |
+| Minimal Gallery | https://minimal.gallery | Minimal websites |
+| Httpster | https://httpster.net | Unusual web design |
+| Curated Design | https://www.curated.design | Design references |
+| Design Spells | https://www.designspells.com | Interesting visual solutions |
+| Cosmos | https://www.cosmos.so | Visual inspiration |
+| Behance | https://www.behance.net | Design projects |
+| Savee | https://savee.it | Visual concepts |
+| Cosmos of Design | https://cosmosofdesign.com | Design inspiration |
+| One Page Love | https://onepagelove.com | One-page websites |
+| Footer.design | https://footer.design | Footer examples |
+| Navbar Gallery | https://www.navbar.gallery | Navigation examples |
+| 404s | https://www.404s.design | Error page design |
+
+## Real product, SaaS, and dashboard interfaces
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| SaaSFrame | https://www.saasframe.io | Real SaaS product interfaces |
+| SaaS Landing Page | https://saaslandingpage.com | SaaS landings |
+| Saaspo | https://saaspo.com | SaaS design solutions |
+| Nicelydone | https://nicelydone.club | Web application interfaces |
+| Page Collective | https://pagecollective.com | Pages and UI patterns |
+| Screenlane | https://screenlane.com | Mobile and web interfaces |
+| UI Garage | https://uigarage.net | UI patterns |
+| UXArchive | https://uxarchive.com | User flows |
+| Pttrns | https://pttrns.com | Mobile interfaces |
+| App Fuel | https://www.theappfuel.com | Mobile app design |
+| Empty States | https://emptystat.es | Empty state design |
+| GoodUI | https://goodui.org | UX patterns and experiments |
+
+## Design resource catalogs
+
+| Name | URL | Use for |
+| --- | --- | --- |
+| TOOOOLS.design | https://www.toools.design | Large catalog of design tools |
+| UI Guideline | https://www.uiguideline.com | Component design patterns |
+| Design Systems | https://www.designsystems.com | Design systems |
+| Design Systems Repo | https://designsystemsrepo.com | Design system collection |
+| Component Gallery | https://component.gallery | Components from various design systems |
+| UI Skills | https://uiskills.design | Interface design resources |
+| shadcn Registry Directory | https://ui.shadcn.com/docs/registry/directory | Third-party shadcn libraries |
