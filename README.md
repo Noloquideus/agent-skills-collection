@@ -10,6 +10,7 @@ Personal store for links, custom skills, agents, and a catalog of upstream agent
 - [links/messaging.md](links/messaging.md) — message brokers and event streaming platforms
 - [links/llm.md](links/llm.md) — LLM models, API providers, serving, and evaluation tools
 - [links/languages.md](links/languages.md) — programming languages and official project sites
+- [links/prompts.md](links/prompts.md) — saved prompt instructions and activation pages
 - [skills/](skills/) — custom skills
 - [agents/](agents/) — custom agents
 - [catalog/README.md](catalog/README.md) — curated upstream agent skills
