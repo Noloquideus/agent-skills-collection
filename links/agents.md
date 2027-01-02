@@ -75,6 +75,7 @@
 | Name | URL | Use for |
 | --- | --- | --- |
 | Context7 | https://github.com/upstash/context7 | Current library documentation |
+| MCP Inspector | https://github.com/modelcontextprotocol/inspector | Discover schemas and test MCP tool invocation |
 | Playwright MCP | https://github.com/microsoft/playwright-mcp | Browser control and E2E testing |
 | Chrome DevTools MCP | https://github.com/ChromeDevTools/chrome-devtools-mcp | Debugging and performance analysis |
 | GitHub MCP | https://github.com/github/github-mcp-server | Repositories, issues, and pull requests |

@@ -1,0 +1,59 @@
+name: Link checks
+
+on:
+  push:
+    paths:
+      - '**.md'
+      - '.github/workflows/link-check.yml'
+  pull_request:
+    paths:
+      - '**.md'
+      - '.github/workflows/link-check.yml'
+  schedule:
+    - cron: '35 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: links-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  local:
+    name: Relative links
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check repository paths and anchors offline
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          token: ''
+          args: >-
+            --offline --scheme file --include-fragments=anchor-only --no-progress
+            README.md AGENTS.md 'links/*.md' 'catalog/*.md' 'skills/**/*.md' 'workflows/*.md'
+          fail: true
+
+  external:
+    name: Public link health (advisory)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check public HTTP(S) links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          lycheeVersion: v0.24.2
+          token: ''
+          args: >-
+            --scheme http --scheme https --exclude-all-private --no-progress
+            --timeout 20 --max-retries 2 --max-concurrency 8
+            README.md AGENTS.md 'links/*.md' 'catalog/*.md' 'skills/**/*.md' 'workflows/*.md'
+          fail: false
